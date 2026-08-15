@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mycophenolate Safety & Monitoring Guide</title>
+<meta name="description" content="Clinical reference for mycophenolate mofetil and mycophenolate sodium safety and monitoring">
+<style>
+:root{
+  --bg:#f4f8f8; --card:#fff; --ink:#183033; --muted:#687c7f;
+  --teal:#0f5d62; --teal2:#e8f2f2; --line:#d7e5e6;
+  --amber:#996315; --amberbg:#fff5e2; --red:#a93636; --redbg:#fff0f0;
+  --blue:#285c73; --bluebg:#edf5f8;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.app{max-width:1080px;margin:auto;min-height:100vh}
+header{background:var(--teal);color:#fff;padding:28px 28px 25px;border-radius:0 0 28px 28px}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;font-weight:800}
+.institution{font-size:13px;font-weight:700;line-height:1.45;margin:8px 0 14px;opacity:.96}
+h1{margin:6px 0 7px;font-size:34px;line-height:1.1}
+.subtitle{max-width:820px;margin:0;opacity:.94;font-size:15px;line-height:1.55}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.pill{padding:7px 11px;border-radius:999px;font-size:12px;font-weight:800}
+.pill.white{background:#fff;color:var(--teal)}.pill.glass{background:rgba(255,255,255,.18)}
+.nav{display:flex;gap:9px;overflow:auto;padding:18px 20px 10px;position:sticky;top:0;background:rgba(244,248,248,.96);backdrop-filter:blur(10px);z-index:20}
+.nav button{border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:999px;white-space:nowrap;cursor:pointer;font-weight:750;color:#38595d}
+.nav button.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+main{padding:12px 20px 40px}
+section{display:none;animation:fade .18s ease}
+section.active{display:block}
+@keyframes fade{from{opacity:.4;transform:translateY(3px)}to{opacity:1;transform:none}}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.card{grid-column:span 6;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px rgba(15,93,98,.05)}
+.card.full{grid-column:1/-1}
+.card h2,.card h3{margin:0 0 10px}.card h2{font-size:23px}.card h3{font-size:17px}
+p{line-height:1.58}.small{font-size:13px;color:var(--muted)}
+.badge{display:inline-block;font-size:11px;font-weight:850;padding:5px 9px;border-radius:999px;margin-bottom:10px;letter-spacing:.03em}
+.teal{background:var(--teal2);color:var(--teal)}.amber{background:var(--amberbg);color:var(--amber)}
+.red{background:var(--redbg);color:var(--red)}.blue{background:var(--bluebg);color:var(--blue)}
+ul,ol{margin:8px 0 0;padding-left:20px;line-height:1.65}
+.steps{display:grid;gap:11px}
+.step{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:#f8fbfb;border:1px solid var(--line)}
+.num{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;font-weight:850;flex:0 0 auto}
+.alert{padding:16px;border-radius:14px;margin-top:12px;border-left:5px solid}
+.alert.am{background:var(--amberbg);border-color:#d28a25;color:#714716}
+.alert.rd{background:var(--redbg);border-color:#c94c4c;color:#772929}
+.alert.bl{background:var(--bluebg);border-color:#4f8196;color:#31596b}
+.stoprule{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.stoprule:last-child{border-bottom:0}.icon{font-size:22px;line-height:1}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.timeline div{background:var(--teal2);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.timeline strong{display:block;color:var(--teal);margin-bottom:5px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.compare .pane{padding:18px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.compare .pane h3{margin-top:0;color:var(--teal)}
+sup{font-size:.7em;color:var(--teal);font-weight:850}
+footer{padding:0 20px 32px;color:var(--muted);font-size:12px;line-height:1.55}
+@media(max-width:760px){
+ h1{font-size:28px}.card{grid-column:1/-1}.timeline{grid-template-columns:1fr 1fr}.compare{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="kicker">Clinical Medication Reference</div>
+  <div class="institution">Divisi Neuroinfeksi-Imunologi<br>Departemen Neurologi FKUI</div>
+  <h1>Mycophenolate Safety & Monitoring Guide</h1>
+  <p class="subtitle">Panduan ringkas untuk penggunaan mikofenolat mofetil (MMF) dan natrium mikofenolat / mycophenolate sodium delayed-release: formulasi, baseline assessment, monitoring, pregnancy safety, interaksi, adverse effects, dan stop rules.</p>
+  <div class="meta">
+    <span class="pill white">For Healthcare Professionals</span>
+    <span class="pill glass">Version 1.0 • Updated August 2026</span>
+  </div>
+</header>
+
+<nav class="nav">
+  <button class="active" data-target="home">Home</button>
+  <button data-target="compare">MMF vs Sodium</button>
+  <button data-target="before">Sebelum Terapi</button>
+  <button data-target="monitor">Monitoring</button>
+  <button data-target="pregnancy">Pregnancy Safety</button>
+  <button data-target="interaction">Interaksi</button>
+  <button data-target="adverse">Adverse Effects</button>
+  <button data-target="stop">Safety & Stop Rules</button>
+  <button data-target="refs">References</button>
+</nav>
+
+<main>
+<section id="home" class="active">
+  <div class="grid">
+    <div class="card full" style="padding:28px">
+      <span class="badge teal">CLINICAL REFERENCE</span>
+      <h2 style="font-size:28px">Mycophenolate Safety & Monitoring Guide</h2>
+      <p style="font-size:16px;max-width:850px">MMF dan mycophenolate sodium merupakan prodrug/formulasi yang menghasilkan mycophenolic acid (MPA). Keduanya memiliki risiko utama yang serupa: <b>embryofetal toxicity, serious infection, cytopenia, dan malignancy</b>.<sup>[1–3]</sup></p>
+      <div class="alert rd"><b>Critical safety:</b> penggunaan selama kehamilan dikaitkan dengan peningkatan pregnancy loss dan congenital malformations. Pregnancy prevention harus menjadi bagian wajib sebelum dan selama terapi.<sup>[1,2]</sup></div>
+      <div class="alert bl"><b>Konteks neuroimunologi:</b> prescribing information FDA/EMA terutama berasal dari penggunaan transplantasi. Pada penyakit neuroimunologi, penggunaan mycophenolate dapat bersifat off-label; dosis, target terapi, dan keputusan retreatment harus mengikuti guideline penyakit serta penilaian klinis individual.</div>
+    </div>
+    <div class="card"><span class="badge teal">FORMULATION</span><h3>Tidak interchangeable</h3><p class="small">Mycophenolate sodium delayed-release dan MMF <b>tidak boleh disubstitusi mg-per-mg</b> atau ditukar secara otomatis karena laju absorpsinya tidak ekuivalen.<sup>[2]</sup></p></div>
+    <div class="card"><span class="badge teal">CBC</span><h3>Monitor sitopenia</h3><p class="small">Label regulator merekomendasikan CBC lebih sering pada tahun pertama; specialty practice dapat menggunakan jadwal berbeda setelah stabil.<sup>[1,2,4]</sup></p></div>
+    <div class="card"><span class="badge teal">INFECTION</span><h3>Infeksi serius & viral reactivation</h3><p class="small">Waspadai infeksi oportunistik, PML, BK/CMV pada konteks transplantasi, serta reaktivasi HBV/HCV pada pasien yang sebelumnya terinfeksi.<sup>[1,2]</sup></p></div>
+    <div class="card"><span class="badge teal">LONG TERM</span><h3>Malignancy vigilance</h3><p class="small">Imunosupresi meningkatkan risiko lymphoma dan malignancy lain, terutama kanker kulit. Edukasi proteksi UV penting.<sup>[1–3]</sup></p></div>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="grid">
+    <div class="card full">
+      <span class="badge teal">FORMULATION COMPARISON</span>
+      <h2>MMF vs Mycophenolate Sodium</h2>
+      <div class="compare">
+        <div class="pane">
+          <h3>Mikofenolat Mofetil (MMF)</h3>
+          <ul>
+            <li>Prodrug yang dikonversi menjadi mycophenolic acid (MPA).</li>
+            <li>Formulasi oral immediate-release.</li>
+            <li>Prescribing information AS untuk transplantasi mencantumkan dosis dewasa 1 g dua kali sehari pada kidney transplant dan 1.5 g dua kali sehari pada heart/liver transplant.<sup>[1]</sup></li>
+            <li>Untuk penggunaan neuroimunologi, dosis mengikuti indikasi/guideline specialty dan tolerabilitas pasien.</li>
+          </ul>
+        </div>
+        <div class="pane">
+          <h3>Mycophenolate Sodium Delayed-Release</h3>
+          <ul>
+            <li>Garam natrium dari MPA dalam formulasi delayed-release.</li>
+            <li>Tablet delayed-release harus ditelan utuh; jangan dihancurkan, dikunyah, atau dipotong.<sup>[2]</sup></li>
+            <li>Label AS kidney transplant mencantumkan 720 mg dua kali sehari.<sup>[2]</sup></li>
+            <li>MMF dan sodium formulation <b>tidak boleh dianggap interchangeable</b> secara langsung.<sup>[2]</sup></li>
+          </ul>
+        </div>
+      </div>
+      <div class="alert bl"><b>MPA-content equivalence ≠ bioequivalence:</b> SPS menyebut mycophenolate sodium <b>720 mg dua kali sehari</b> kira-kira setara dengan MMF <b>1 g dua kali sehari</b> <b>hanya dalam kandungan mycophenolic acid (MPA)</b>.<sup>[5]</sup> Ini <b>bukan</b> bukti bioequivalence dan <b>bukan</b> instruksi switching otomatis. DailyMed menyatakan kedua formulasi tidak boleh digunakan secara interchangeable tanpa supervisi dokter karena laju absorpsinya tidak ekuivalen.<sup>[2]</sup></div>
+    </div>
+  </div>
+</section>
+
+<section id="before">
+  <div class="grid">
+    <div class="card full">
+      <span class="badge teal">PRE-TREATMENT</span>
+      <h2>Sebelum memulai terapi</h2>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><b>CBC/DPL lengkap</b><br><span class="small">Dokumentasikan hemoglobin, leukosit, neutrofil, dan trombosit sebagai baseline sebelum terapi.<sup>[1,2,4]</sup></span></div></div>
+        <div class="step"><div class="num">2</div><div><b>Fungsi hati & albumin</b><br><span class="small">Periksa ALT/AST/LFT dan albumin sesuai practical specialty monitoring guidance.<sup>[4]</sup></span></div></div>
+        <div class="step"><div class="num">3</div><div><b>Fungsi ginjal</b><br><span class="small">Periksa kreatinin/eGFR sebelum terapi dan monitor selama penggunaan.<sup>[4]</sup></span></div></div>
+        <div class="step"><div class="num">4</div><div><b>Pregnancy assessment</b><br><span class="small">Pada perempuan dengan potensi reproduksi, label AS merekomendasikan pregnancy test segera sebelum terapi, tes kedua 8–10 hari kemudian, dan pengulangan pada routine follow-up.<sup>[1,2]</sup></span></div></div>
+        <div class="step"><div class="num">5</div><div><b>Status vaksinasi</b><br><span class="small">Review vaksinasi sebelum memulai. Vaksin hidup harus dihindari selama terapi, dan respons terhadap vaksin dapat berkurang.<sup>[2,4]</sup></span></div></div>
+        <div class="step"><div class="num">6</div><div><b>Infeksi & faktor risiko</b><br><span class="small">Nilai infeksi aktif, riwayat infeksi berulang, serta HBV/HCV dan infeksi lain sesuai faktor risiko/terapi kombinasi.</span></div></div>
+        <div class="step"><div class="num">7</div><div><b>Medication review</b><br><span class="small">Identifikasi antasid Mg/Al, PPI, sevelamer, cholestyramine/bile-acid sequestrants, rifampin, antiviral tertentu, antibiotik tertentu, azathioprine, dan obat lain yang dapat mengubah MPA exposure atau meningkatkan toksisitas. Pastikan juga formulasi mycophenolate yang digunakan tidak berubah tanpa review dokter.<sup>[1,2]</sup></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="monitor">
+  <div class="grid">
+    <div class="card full">
+      <span class="badge teal">MONITORING</span>
+      <h2>Monitoring selama terapi</h2>
+      <p class="small">Dua pendekatan ditampilkan: prescribing information untuk hematologic monitoring dan practical specialty monitoring setelah terapi stabil.</p>
+    </div>
+
+    <div class="card full">
+      <span class="badge blue">CBC — PRODUCT LABEL</span>
+      <h3>Monitoring hematologi tahun pertama</h3>
+      <div class="timeline">
+        <div><strong>Bulan 1</strong>Setiap minggu</div>
+        <div><strong>Bulan 2–3</strong>2× per bulan</div>
+        <div><strong>Bulan 4–12</strong>Setiap bulan</div>
+        <div><strong>Abnormal</strong>Lebih sering sesuai kondisi</div>
+      </div>
+      <div class="alert bl"><b>Nuansa label:</b> label MMF menyatakan <i>consider monitoring</i> CBC dengan jadwal ini, sedangkan label mycophenolic acid delayed-release menyatakan CBC <i>should be performed</i> dengan jadwal yang sama.<sup>[1,2]</sup></div>
+    </div>
+
+    <div class="card">
+      <span class="badge teal">SPECIALTY PRACTICE</span>
+      <h3>Setelah mulai / perubahan dosis</h3>
+      <p class="small">SPS practical guidance: <b>setiap 2 minggu minimal 6 minggu sampai dosis stabil</b>, kemudian setiap 3 bulan untuk CBC, albumin, ALT/AST, dan fungsi ginjal.<sup>[4]</sup></p>
+    </div>
+
+    <div class="card">
+      <span class="badge teal">ONCE STABLE</span>
+      <h3>Terapi stabil</h3>
+      <p class="small">SPS menyarankan CBC, ALT/AST, albumin, dan kreatinin/eGFR <b>setidaknya setiap 12 minggu</b> setelah stabil.<sup>[4]</sup></p>
+    </div>
+
+    <div class="card">
+      <span class="badge amber">NEUTROPENIA</span>
+      <h3>ANC &lt;1.3 ×10³/µL</h3>
+      <p class="small">Prescribing information MMF dan mycophenolic acid delayed-release menggunakan <b>ANC &lt;1.3 ×10³/µL</b> sebagai trigger untuk interupsi atau reduksi dosis, evaluasi penyebab, dan tata laksana yang sesuai.<sup>[1,2]</sup></p>
+    </div>
+
+    <div class="card">
+      <span class="badge amber">TRENDS</span>
+      <h3>Perhatikan tren</h3>
+      <p class="small">Penurunan progresif leukosit/neutrofil, peningkatan transaminase, penurunan albumin, atau memburuknya fungsi ginjal dapat menandakan toksisitas sebelum mencapai cut-off absolut.<sup>[4]</sup></p>
+    </div>
+
+    <div class="card">
+      <span class="badge blue">INFECTION</span>
+      <h3>Clinical surveillance</h3>
+      <ul>
+        <li>Demam, batuk, infeksi baru atau berulang</li>
+        <li>Herpes zoster atau infeksi oportunistik</li>
+        <li>Gejala neurologis baru yang mencurigakan PML</li>
+        <li>Pada HBV/HCV sebelumnya: monitor tanda klinis dan laboratorium reaktivasi</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <span class="badge blue">GI & AIS</span>
+      <h3>Gejala yang perlu ditanyakan</h3>
+      <ul>
+        <li>Diare persisten / berat</li>
+        <li>Nyeri abdomen atau perdarahan GI</li>
+        <li>Demam + arthralgia/arthritis/myalgia setelah mulai atau menaikkan dosis</li>
+        <li>Rash, angioedema, atau gejala hipersensitivitas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="pregnancy">
+  <div class="grid">
+    <div class="card full">
+      <span class="badge red">EMBRYOFETAL TOXICITY</span>
+      <h2>Pregnancy Prevention & Reproductive Safety</h2>
+      <div class="alert rd"><b>Mycophenolate bersifat teratogenik.</b> Penggunaan selama kehamilan dikaitkan dengan peningkatan first-trimester pregnancy loss dan congenital malformations. Bila tersedia alternatif yang lebih aman, hindari penggunaan pada kehamilan.<sup>[1–3]</sup></div>
+    </div>
+    <div class="card">
+      <span class="badge red">FEMALE PATIENTS</span>
+      <h3>Pregnancy testing</h3>
+      <ul>
+        <li>Tes segera sebelum mulai terapi.</li>
+        <li>Ulangi <b>8–10 hari kemudian</b>.</li>
+        <li>Ulangi selama routine follow-up.<sup>[1,2]</sup></li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="badge red">CONTRACEPTION</span>
+      <h3>Perempuan dengan potensi reproduksi</h3>
+      <p class="small">Gunakan kontrasepsi yang dapat diterima selama terapi dan selama <b>6 minggu setelah penghentian</b>. Mycophenolate dapat menurunkan exposure hormon kontrasepsi oral; additional barrier method dapat diperlukan sesuai label.<sup>[1,2]</sup></p>
+    </div>
+    <div class="card">
+      <span class="badge amber">MALE PATIENTS</span>
+      <h3>Pasien laki-laki</h3>
+      <p class="small">Label AS merekomendasikan pasien laki-laki yang aktif seksual dan/atau pasangan perempuan mereka menggunakan kontrasepsi efektif selama terapi dan setidaknya <b>90 hari setelah penghentian</b>.<sup>[1,2]</sup></p>
+    </div>
+    <div class="card">
+      <span class="badge amber">PREGNANCY PLANNING</span>
+      <h3>Bila merencanakan kehamilan</h3>
+      <p class="small">Diskusikan alternatif immunosuppressant dengan embryofetal toxicity lebih rendah dan lakukan transisi secara terencana. Jangan menghentikan imunosupresi secara mendadak tanpa penilaian risiko penyakit dasar.<sup>[1,2]</sup></p>
+    </div>
+  </div>
+</section>
+
+<section id="interaction">
+  <div class="grid">
+    <div class="card full">
+      <span class="badge red">DRUG INTERACTIONS</span>
+      <h2>Interaksi penting</h2>
+    </div>
+    <div class="card">
+      <span class="badge amber">ANTACID Mg/Al</span>
+      <h3>Menurunkan MPA exposure</h3>
+      <p class="small">Untuk MMF, antasid Mg/Al diberikan setidaknya <b>2 jam setelah MMF</b>. Pada delayed-release mycophenolate sodium, jangan diberikan bersamaan.<sup>[1,2]</sup></p>
+    </div>
+    <div class="card">
+      <span class="badge amber">PPI</span>
+      <h3>Terutama relevan pada MMF</h3>
+      <p class="small">PPI dapat menurunkan systemic MPA exposure dari MMF; monitor perubahan efektivitas bila diberikan bersama.<sup>[1]</sup></p>
+    </div>
+    <div class="card">
+      <span class="badge red">CHOLESTYRAMINE</span>
+      <h3>Enterohepatic recirculation</h3>
+      <p class="small">Bile-acid sequestrants dan agen lain yang mengganggu enterohepatic recirculation dapat menurunkan MPA exposure secara bermakna dan dapat menurunkan efektivitas.<sup>[1,2]</sup></p>
+    </div>
+    <div class="card">
+      <span class="badge amber">SEVELAMER</span>
+      <h3>Phosphate binders</h3>
+      <p class="small">Dapat menurunkan MPA exposure. Untuk MMF, calcium-free phosphate binder diberikan setidaknya 2 jam setelah MMF; jangan diberikan simultan dengan sodium delayed-release.<sup>[1,2]</sup></p>
+    </div>
+    <div class="card">
+      <span class="badge red">AZATHIOPRINE</span>
+      <h3>Hindari kombinasi tanpa alasan khusus</h3>
+      <p class="small">Penggunaan bersama azathioprine tidak direkomendasikan secara rutin karena keduanya menghambat purine metabolism dan kombinasi tersebut belum dipelajari secara memadai.<sup>[1,2]</sup></p>
+    </div>
+    <div class="card">
+      <span class="badge amber">OTHER INTERACTIONS</span>
+      <h3>Review bila ada perubahan terapi</h3>
+      <p class="small">Rifampin, cyclosporine, beberapa antibiotik, acyclovir/ganciclovir-class agents, dan obat yang memengaruhi glucuronidation dapat mengubah MPA exposure atau toksisitas.<sup>[1,2]</sup></p>
+    </div>
+  </div>
+</section>
+
+<section id="adverse">
+  <div class="grid">
+    <div class="card"><span class="badge red">HEMATOLOGIC</span><h3>Blood dyscrasias</h3><ul><li>Neutropenia</li><li>Anemia</li><li>Thrombocytopenia / pancytopenia</li><li>Rare pure red cell aplasia</li></ul></div>
+    <div class="card"><span class="badge amber">GI</span><h3>Gastrointestinal</h3><ul><li>Diare, mual, muntah</li><li>Abdominal pain</li><li>GI ulceration</li><li>GI bleeding/perforation yang serius namun jarang</li></ul></div>
+    <div class="card"><span class="badge red">INFECTION</span><h3>Serious infection</h3><p class="small">Risiko mencakup bacterial, viral, fungal, protozoal, opportunistic infection, dan viral reactivation; risiko meningkat dengan total burden imunosupresi.<sup>[1,2]</sup></p></div>
+    <div class="card"><span class="badge blue">NEUROLOGIC</span><h3>PML</h3><p class="small">PML telah dilaporkan pada pasien immunosuppressed yang menerima mycophenolate. Defisit neurologis baru/progresif memerlukan evaluasi segera.<sup>[1]</sup></p></div>
+    <div class="card"><span class="badge amber">AIS</span><h3>Acute inflammatory syndrome</h3><p class="small">Dapat muncul dalam minggu–bulan setelah memulai atau menaikkan dosis berupa fever, arthralgia/arthritis, myalgia, dan inflammatory markers meningkat tanpa bukti infeksi atau relapse penyakit.<sup>[1,2]</sup></p></div>
+    <div class="card"><span class="badge red">MALIGNANCY</span><h3>Long-term risk</h3><p class="small">Imunosupresi meningkatkan risiko lymphoma dan malignancy lain, khususnya kanker kulit. Anjurkan proteksi UV dan surveillance sesuai risiko.<sup>[1–3]</sup></p></div>
+  </div>
+</section>
+
+<section id="stop">
+  <div class="grid">
+    <div class="card full">
+      <span class="badge red">SAFETY & STOP RULES</span>
+      <h2>Kapan terapi perlu ditahan / dihentikan dan dievaluasi segera</h2>
+      <div class="stoprule"><div class="icon">🛑</div><div><b>ANC &lt;1.3 ×10³/µL atau blood dyscrasia bermakna</b><br><span class="small">Interupsi atau reduksi dosis dan evaluasi penyebab, termasuk obat concomitant dan infeksi virus.<sup>[1,2]</sup></span></div></div>
+      <div class="stoprule"><div class="icon">🦠</div><div><b>Infeksi serius atau viral reactivation</b><br><span class="small">Pada infeksi baru atau reaktivasi viral yang serius, pertimbangkan reduksi atau penghentian sementara dengan menyeimbangkan risiko infeksi terhadap kebutuhan mengendalikan penyakit dasar.<sup>[1,2]</sup></span></div></div>
+      <div class="stoprule"><div class="icon">🧠</div><div><b>Suspek PML</b><br><span class="small">Gejala neurologis baru atau progresif pada pasien immunosuppressed memerlukan evaluasi segera untuk PML.<sup>[1]</sup></span></div></div>
+      <div class="stoprule"><div class="icon">⚠️</div><div><b>Hypersensitivity / anaphylaxis / angioedema</b><br><span class="small">Hentikan mycophenolate dan berikan tata laksana yang sesuai sampai gejala teratasi.<sup>[1,2]</sup></span></div></div>
+      <div class="stoprule"><div class="icon">🔥</div><div><b>Acute inflammatory syndrome</b><br><span class="small">Bila AIS sesuai secara klinis setelah menyingkirkan infeksi dan relapse, label menyarankan penghentian dan pertimbangan terapi alternatif.<sup>[1,2]</sup></span></div></div>
+      <div class="stoprule"><div class="icon">🩸</div><div><b>GI bleeding, ulceration, atau perforation serius</b><br><span class="small">Hentikan sementara dan evaluasi segera; lakukan penilaian gastroenterologi/bedah sesuai kondisi klinis.<sup>[1,2]</sup></span></div></div>
+      <div class="stoprule"><div class="icon">🤰</div><div><b>Kehamilan terkonfirmasi</b><br><span class="small">Segera evaluasi risiko–manfaat dan alternatif yang lebih aman. Jangan menghentikan imunosupresi secara mendadak tanpa rencana klinis.<sup>[1,2]</sup></span></div></div>
+      <div class="alert am"><b>Practical cut-offs:</b> specialty protocols dapat menggunakan batas WCC, neutrofil, trombosit, ALT/AST, albumin, dan eGFR untuk withholding therapy. Angka tersebut sebaiknya digunakan sebagai trigger untuk specialist review, bukan aturan universal untuk seluruh indikasi.<sup>[4]</sup></div>
+    </div>
+  </div>
+</section>
+
+<section id="refs">
+  <div class="grid">
+    <div class="card full">
+      <span class="badge teal">REFERENCES</span>
+      <h2>Daftar Referensi Terverifikasi</h2>
+      <p class="small">Status referensi diverifikasi Agustus 2026. Regulatory labels menjadi sumber utama untuk safety dan administration; specialty guidance digunakan untuk practical monitoring dan switching.</p>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><b>U.S. National Library of Medicine. DailyMed — Mycophenolate Mofetil, Full Prescribing Information.</b><br><span class="small">Primary regulatory reference untuk embryofetal toxicity, malignancy, serious/opportunistic infections, neutropenia, CBC monitoring, GI toxicity, PML, acute inflammatory syndrome, hypersensitivity, contraception, dan drug interactions. Label terkini ditinjau Agustus 2026.</span></div></div>
+
+        <div class="step"><div class="num">2</div><div><b>U.S. National Library of Medicine. DailyMed — Mycophenolic Acid Delayed-Release Tablets, Full Prescribing Information.</b><br><span class="small">Primary regulatory reference untuk mycophenolate sodium delayed-release, non-interchangeability dengan MMF karena laju absorpsi tidak ekuivalen, CBC monitoring, ANC trigger, pregnancy safety, immunization, GI toxicity, AIS, hypersensitivity, dan interactions. Label terkini ditinjau Agustus 2026.</span></div></div>
+
+        <div class="step"><div class="num">3</div><div><b>European Medicines Agency (EMA).</b> CellCept (mycophenolate mofetil) — EPAR and Product Information. Product Information last updated 7 May 2026.<br><span class="small">European regulatory reference untuk safe use, pregnancy prevention, malignancy, infection risk, dan patient safety information.</span></div></div>
+
+        <div class="step"><div class="num">4</div><div><b>NHS Specialist Pharmacy Service.</b> Mycophenolate Mofetil Monitoring. Last updated 7 January 2026.<br><span class="small">Practical specialty monitoring guidance: baseline assessment; CBC, ALT/AST, albumin, dan renal monitoring setelah mulai/perubahan dosis serta pada terapi stabil; trend interpretation; dan specialist-review thresholds. SPS mencatat entry sedang diperbarui untuk selaras dengan BSR guideline November 2025.</span></div></div>
+
+        <div class="step"><div class="num">5</div><div><b>NHS Specialist Pharmacy Service.</b> Specific Medicine Switches for Solid Dose and Liquid Formulations. Last updated 13 February 2026.<br><span class="small">Supporting switching reference. Menyatakan mycophenolate sodium 720 mg twice daily kira-kira setara dengan MMF 1 g twice daily <b>dalam kandungan MPA</b>; ini tidak mengubah regulatory warning bahwa formulasi tidak interchangeable secara otomatis.</span></div></div>
+
+        <div class="step"><div class="num">6</div><div><b>American College of Rheumatology.</b> Mycophenolate Mofetil and Mycophenolate Sodium. Updated February 2025.<br><span class="small">Supporting educational reference untuk counseling mengenai adverse effects, infection precautions, laboratory monitoring, pregnancy, dan vaccination. Bukan primary prescribing guideline.</span></div></div>
+      </div>
+      <div class="alert bl"><b>Hierarchy of evidence:</b> [1–3] regulatory sources; [4–5] practical specialist guidance; [6] supporting educational guidance. Untuk penggunaan neuroimunologi off-label, keputusan dosis dan monitoring harus diselaraskan dengan guideline penyakit, komorbid, terapi kombinasi, dan protokol institusi.</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <b>Divisi Neuroinfeksi-Imunologi • Departemen Neurologi FKUI</b><br>
+  <b>For Healthcare Professionals.</b> Mycophenolate Safety & Monitoring Guide • Version 1.0 • Updated August 2026.<br>
+  Clinical reference ini tidak menggantikan prescribing information, guideline penyakit, protokol institusi, atau penilaian klinis individual.
+</footer>
+</div>
+
+<script>
+const buttons=[...document.querySelectorAll('.nav button')];
+const sections=[...document.querySelectorAll('main section')];
+buttons.forEach(btn=>btn.addEventListener('click',()=>{
+  buttons.forEach(b=>b.classList.remove('active'));
+  sections.forEach(s=>s.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(btn.dataset.target).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}));
+</script>
+</body>
+</html>
